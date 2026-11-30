@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<rect width="600" height="600" fill="#f7f8fa"/>
+<text x="300" y="44" font-size="26" font-weight="700" fill="#1f2d3a">VM vs Contenedor LXC</text>
+<g font-size="17">
+<text x="160" y="90" font-weight="700" fill="#3d4f5d">VM (KVM)</text>
+<rect x="60" y="110" width="200" height="60" rx="8" fill="#eaf0f5"/><text x="160" y="146">Aplicación</text>
+<rect x="60" y="180" width="200" height="60" rx="8" fill="#eaf0f5"/><text x="160" y="216">Bibliotecas</text>
+<rect x="60" y="250" width="200" height="60" rx="8" fill="#3d4f5d"/><text x="160" y="286" fill="#fff">SO invitado + kernel</text>
+<rect x="60" y="320" width="200" height="60" rx="8" fill="#aab7c2"/><text x="160" y="356">Hardware virtual</text>
+<text x="440" y="90" font-weight="700" fill="#e57000">Contenedor LXC</text>
+<rect x="340" y="250" width="200" height="60" rx="8" fill="#fdf0e3"/><text x="440" y="286">Aplicación</text>
+<rect x="340" y="320" width="200" height="60" rx="8" fill="#fdf0e3"/><text x="440" y="356">Bibliotecas</text>
+<rect x="40" y="400" width="520" height="70" rx="10" fill="#e57000"/><text x="300" y="442" fill="#fff" font-weight="700">Kernel del anfitrión Proxmox VE</text>
+<rect x="40" y="485" width="520" height="60" rx="10" fill="#1f2d3a"/><text x="300" y="521" fill="#fff">Hardware físico</text>
+</g>
+<text x="300" y="580" font-size="15" fill="#555">El contenedor no lleva kernel propio: arranca en segundos y ocupa menos</text>
+</svg>

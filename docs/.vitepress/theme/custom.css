@@ -1,0 +1,38 @@
+:root {
+  --vp-c-brand-1: #e57000;
+  --vp-c-brand-2: #f08a24;
+  --vp-c-brand-3: #c85f00;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #e57000 30%, #f5b041);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #e57000 50%, #3d4f5d 50%);
+  --vp-home-hero-image-filter: blur(56px);
+}
+
+/* Maquetación a dos columnas: imagen a la izquierda, texto a la derecha */
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  align-items: center;
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+
+.dos-columnas img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.dos-columnas h3 {
+  margin-top: 0;
+}
+
+/* En móviles pasamos a una sola columna */
+@media (max-width: 640px) {
+  .dos-columnas {
+    grid-template-columns: 1fr;
+  }
+}

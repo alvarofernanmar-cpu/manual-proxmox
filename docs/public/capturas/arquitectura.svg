@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Segoe UI,Arial,sans-serif">
+<rect width="900" height="560" fill="#f7f8fa"/>
+<text x="450" y="42" font-size="26" font-weight="700" text-anchor="middle" fill="#1f2d3a">Arquitectura de un nodo Proxmox VE</text>
+<rect x="40" y="470" width="820" height="60" rx="10" fill="#3d4f5d"/><text x="450" y="507" font-size="20" fill="#fff" text-anchor="middle">Hardware físico: CPU (VT-x / AMD-V) · RAM · Discos · Red</text>
+<rect x="40" y="390" width="820" height="64" rx="10" fill="#e57000"/><text x="450" y="420" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Proxmox VE (Debian GNU/Linux + kernel con KVM)</text><text x="450" y="442" font-size="15" fill="#fff" text-anchor="middle">Interfaz web :8006 · pve-cluster · almacenamiento ZFS / LVM / Ceph</text>
+<rect x="40" y="90" width="400" height="280" rx="12" fill="#fff" stroke="#3d4f5d" stroke-width="2"/><text x="240" y="122" font-size="20" font-weight="700" fill="#1f2d3a" text-anchor="middle">Máquinas virtuales (KVM/QEMU)</text>
+<g font-size="15" fill="#1f2d3a" text-anchor="middle">
+<rect x="60" y="145" width="170" height="205" rx="8" fill="#eaf0f5"/><text x="145" y="175" font-weight="700">VM 100</text><text x="145" y="200">Windows Server</text><text x="145" y="230">Apps</text><rect x="75" y="290" width="140" height="44" rx="6" fill="#3d4f5d"/><text x="145" y="318" fill="#fff">Kernel propio</text>
+<rect x="250" y="145" width="170" height="205" rx="8" fill="#eaf0f5"/><text x="335" y="175" font-weight="700">VM 101</text><text x="335" y="200">Ubuntu Server</text><text x="335" y="230">Apps</text><rect x="265" y="290" width="140" height="44" rx="6" fill="#3d4f5d"/><text x="335" y="318" fill="#fff">Kernel propio</text>
+</g>
+<rect x="460" y="90" width="400" height="280" rx="12" fill="#fff" stroke="#e57000" stroke-width="2"/><text x="660" y="122" font-size="20" font-weight="700" fill="#1f2d3a" text-anchor="middle">Contenedores LXC</text>
+<g font-size="15" fill="#1f2d3a" text-anchor="middle">
+<rect x="480" y="145" width="110" height="140" rx="8" fill="#fdf0e3"/><text x="535" y="175" font-weight="700">CT 200</text><text x="535" y="200">Nginx</text>
+<rect x="605" y="145" width="110" height="140" rx="8" fill="#fdf0e3"/><text x="660" y="175" font-weight="700">CT 201</text><text x="660" y="200">MariaDB</text>
+<rect x="730" y="145" width="110" height="140" rx="8" fill="#fdf0e3"/><text x="785" y="175" font-weight="700">CT 202</text><text x="785" y="200">DNS</text>
+<rect x="480" y="300" width="360" height="50" rx="6" fill="#fff" stroke="#e57000" stroke-dasharray="6 4"/><text x="660" y="331">Comparten el kernel del anfitrión</text>
+</g>
+</svg>

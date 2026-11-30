@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Segoe UI,Arial,sans-serif" font-size="14">
+<rect width="900" height="540" fill="#fff"/>
+<rect width="900" height="36" fill="#dfe3e8"/><circle cx="20" cy="18" r="6" fill="#ec6a5e"/><circle cx="40" cy="18" r="6" fill="#f4bf4f"/><circle cx="60" cy="18" r="6" fill="#61c554"/>
+<rect x="90" y="8" width="500" height="20" rx="10" fill="#fff"/><text x="105" y="23" fill="#555">https://192.168.1.10:8006</text>
+<rect y="36" width="900" height="44" fill="#3d4f5d"/><text x="20" y="64" font-size="18" font-weight="700" fill="#fff">Proxmox VE</text><text x="160" y="64" fill="#cfd8df">Virtual Environment 8.x</text>
+<rect x="590" y="46" width="130" height="26" rx="4" fill="#e57000"/><text x="655" y="64" fill="#fff" text-anchor="middle">Crear VM</text>
+<rect x="730" y="46" width="150" height="26" rx="4" fill="#e57000"/><text x="805" y="64" fill="#fff" text-anchor="middle">Crear CT</text>
+<rect x="0" y="80" width="250" height="460" fill="#f2f4f6"/>
+<g fill="#1f2d3a"><text x="16" y="110" font-weight="700">Vista de servidor</text><text x="24" y="138">▾ Centro de datos</text><text x="40" y="164">▾ pve01</text>
+<text x="60" y="190">▣ 100 (win-server)</text><text x="60" y="216">▣ 101 (ubuntu-web)</text><text x="60" y="242">▢ 200 (nginx)</text><text x="60" y="268">▢ 201 (mariadb)</text><text x="60" y="294">◫ local</text><text x="60" y="320">◫ local-lvm</text></g>
+<text x="270" y="112" font-size="18" font-weight="700" fill="#1f2d3a">Nodo «pve01» · Resumen</text>
+<g fill="#1f2d3a">
+<text x="270" y="150">Uso de CPU</text><rect x="400" y="138" width="450" height="16" rx="8" fill="#e6e9ec"/><rect x="400" y="138" width="130" height="16" rx="8" fill="#e57000"/>
+<text x="270" y="184">Memoria</text><rect x="400" y="172" width="450" height="16" rx="8" fill="#e6e9ec"/><rect x="400" y="172" width="250" height="16" rx="8" fill="#e57000"/>
+<text x="270" y="218">Disco raíz</text><rect x="400" y="206" width="450" height="16" rx="8" fill="#e6e9ec"/><rect x="400" y="206" width="90" height="16" rx="8" fill="#e57000"/>
+</g>
+<rect x="270" y="250" width="610" height="270" rx="8" fill="#f7f8fa" stroke="#dfe3e8"/><text x="290" y="278" font-weight="700" fill="#1f2d3a">Carga de CPU (últimas 24 h)</text>
+<polyline points="290,480 340,450 390,465 440,410 490,430 540,380 590,400 640,350 690,370 740,330 790,360 860,340" fill="none" stroke="#e57000" stroke-width="3"/>
+<line x1="290" y1="490" x2="860" y2="490" stroke="#bbb"/>
+</svg>
